@@ -1,0 +1,25 @@
+#IDE
+.vscode/
+.idea/
+
+# Dependencies
+frontend/node_modules/
+
+# Frontend Production build artifacts
+frontend/dist/
+frontend/build/
+# frontend/public/
+# frontend/www/
+
+# Logs and environment
+*.log
+.env*
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Capacitor specific logs
+capacitor-build.log
+capacitor-run.log
